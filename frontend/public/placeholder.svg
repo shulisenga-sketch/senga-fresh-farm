@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#F4ECDF"/>
+  <circle cx="400" cy="265" r="105" fill="#174D32" opacity=".08"/>
+  <path d="M400 175c-38 25-60 56-60 89 0 36 27 61 60 61s60-25 60-61c0-33-22-64-60-89Z" fill="#3E8E41" opacity=".8"/>
+  <path d="M400 219v78M400 252l-21-21M400 269l24-24" fill="none" stroke="#F8F5EE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M250 410c42-31 86-47 132-47h36c46 0 90 16 132 47" fill="none" stroke="#D8C3A5" stroke-width="12" stroke-linecap="round"/>
+  <text x="400" y="485" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="4" fill="#174D32">SENGA FRESH FARM</text>
+  <text x="400" y="522" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" letter-spacing="2" fill="#6c4e3b">Fresh from Our Farms, Straight to You.</text>
+</svg>

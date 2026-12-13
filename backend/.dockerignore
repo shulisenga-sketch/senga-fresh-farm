@@ -1,0 +1,9 @@
+.env
+.env.*
+*.exe
+server
+uploads/
+tmp/
+.git/
+.gitignore
+*.md

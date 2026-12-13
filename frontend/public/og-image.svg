@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#174D32"/>
+      <stop offset="1" stop-color="#0c2d1e"/>
+    </linearGradient>
+    <pattern id="p" width="70" height="70" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2" fill="#D8C3A5" opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect width="1200" height="630" fill="url(#p)"/>
+  <g transform="translate(110 95)">
+    <rect width="120" height="120" rx="34" fill="#3E8E41"/>
+    <path d="M60 18c-17 11-27 25-27 40 0 16 10 27 27 27s27-11 27-27c0-15-10-29-27-40Z" fill="#F8F5EE" opacity=".95"/>
+    <path d="M60 38v33M60 52l-10-10M60 60l11-11" fill="none" stroke="#174D32" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="150" y="58" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="7" fill="#FFFFFF">SENGA</text>
+    <text x="153" y="96" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="10" fill="#D8C3A5">FRESH FARM</text>
+  </g>
+  <text x="110" y="370" font-family="Georgia, serif" font-size="64" fill="#FFFFFF">Fresh from Our Farms,</text>
+  <text x="110" y="452" font-family="Georgia, serif" font-size="64" fill="#D8C3A5">Straight to You.</text>
+  <text x="112" y="530" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="25" fill="#b2d1bf">Fresh produce · Cattle · Goats · Poultry</text>
+  <text x="112" y="570" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="22" fill="#84b39a">Chamwino, Dodoma · Tanzania · +255 784 803 072</text>
+</svg>

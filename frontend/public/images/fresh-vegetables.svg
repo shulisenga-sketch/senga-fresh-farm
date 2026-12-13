@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#91c7aa"/><stop offset="1" stop-color="#dce9d4"/></linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#76553b"/><stop offset="1" stop-color="#3f3328"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="1000" cy="150" r="74" fill="#f5dc9a" opacity=".9"/>
+  <path d="M0 430C260 350 420 390 620 330c220-65 380-50 580 15v455H0z" fill="#6f9b70"/>
+  <path d="M0 520C330 430 520 520 760 420c180-75 320-52 440-15v395H0z" fill="url(#soil)"/>
+  <g fill="#2f7438">
+    <ellipse cx="170" cy="530" rx="110" ry="54" transform="rotate(-18 170 530)"/><ellipse cx="320" cy="495" rx="115" ry="58" transform="rotate(12 320 495)"/>
+    <ellipse cx="510" cy="505" rx="125" ry="62" transform="rotate(-8 510 505)"/><ellipse cx="720" cy="460" rx="125" ry="58" transform="rotate(14 720 460)"/>
+    <ellipse cx="930" cy="500" rx="130" ry="62" transform="rotate(-12 930 500)"/><ellipse cx="1120" cy="455" rx="115" ry="55" transform="rotate(10 1120 455)"/>
+  </g>
+  <g fill="#77b767"><circle cx="155" cy="500" r="48"/><circle cx="220" cy="550" r="55"/><circle cx="505" cy="480" r="58"/><circle cx="570" cy="530" r="52"/><circle cx="900" cy="470" r="60"/><circle cx="980" cy="530" r="56"/></g>
+  <path d="M520 800c-60-170-44-310 60-420M780 800c20-170 95-300 180-390" fill="none" stroke="#b9a184" stroke-width="24" opacity=".55"/>
+</svg>
