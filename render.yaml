@@ -57,7 +57,6 @@ services:
     name: senga-fresh-farm-web
     runtime: static
     plan: free
-    region: frankfurt
     buildCommand: cd frontend && npm ci && npm run build
     staticPublishPath: ./frontend/dist
     autoDeploy: true
